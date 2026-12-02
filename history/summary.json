@@ -12,9 +12,9 @@
     "uptimeYear": "97.56%",
     "time": 595,
     "timeDay": 427,
-    "timeWeek": 633,
-    "timeMonth": 609,
-    "timeYear": 599,
+    "timeWeek": 644,
+    "timeMonth": 611,
+    "timeYear": 600,
     "dailyMinutesDown": {
       "2026-07-31": 468,
       "2026-08-01": 243,
@@ -84,9 +84,9 @@
     "uptimeYear": "97.71%",
     "time": 542,
     "timeDay": 489,
-    "timeWeek": 708,
-    "timeMonth": 657,
-    "timeYear": 552,
+    "timeWeek": 720,
+    "timeMonth": 658,
+    "timeYear": 553,
     "dailyMinutesDown": {
       "2026-07-28": 43,
       "2026-07-29": 206,
@@ -159,8 +159,8 @@
     "uptimeYear": "100.00%",
     "time": 233,
     "timeDay": 181,
-    "timeWeek": 244,
-    "timeMonth": 225,
+    "timeWeek": 250,
+    "timeMonth": 226,
     "timeYear": 231,
     "dailyMinutesDown": {}
   },
@@ -177,9 +177,9 @@
     "uptimeYear": "98.23%",
     "time": 360,
     "timeDay": 398,
-    "timeWeek": 480,
-    "timeMonth": 479,
-    "timeYear": 365,
+    "timeWeek": 490,
+    "timeMonth": 480,
+    "timeYear": 366,
     "dailyMinutesDown": {
       "2026-07-04": 49,
       "2026-07-07": 168,
@@ -255,9 +255,9 @@
     "uptimeYear": "98.18%",
     "time": 347,
     "timeDay": 411,
-    "timeWeek": 469,
-    "timeMonth": 450,
-    "timeYear": 353,
+    "timeWeek": 475,
+    "timeMonth": 452,
+    "timeYear": 354,
     "dailyMinutesDown": {
       "2026-06-28": 121,
       "2026-06-30": 78,
@@ -340,7 +340,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 572,
+      "2026-12-02": 1153,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -738,8 +738,8 @@
     "uptimeYear": "98.17%",
     "time": 254,
     "timeDay": 240,
-    "timeWeek": 413,
-    "timeMonth": 458,
+    "timeWeek": 425,
+    "timeMonth": 460,
     "timeYear": 254,
     "dailyMinutesDown": {
       "2026-06-09": 364,
@@ -817,8 +817,8 @@
     "uptimeYear": "100.00%",
     "time": 176,
     "timeDay": 190,
-    "timeWeek": 352,
-    "timeMonth": 352,
+    "timeWeek": 361,
+    "timeMonth": 353,
     "timeYear": 178,
     "dailyMinutesDown": {}
   },
@@ -828,14 +828,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.gegi.usherbrooke.ca.ico",
     "slug": "horarius-prod",
     "status": "degraded",
-    "uptime": "98.79%",
-    "uptimeDay": "99.67%",
-    "uptimeWeek": "52.48%",
-    "uptimeMonth": "56.83%",
-    "uptimeYear": "94.02%",
+    "uptime": "98.77%",
+    "uptimeDay": "59.33%",
+    "uptimeWeek": "48.02%",
+    "uptimeMonth": "55.56%",
+    "uptimeYear": "93.91%",
     "time": 491,
     "timeDay": 646,
-    "timeWeek": 759,
+    "timeWeek": 769,
     "timeMonth": 743,
     "timeYear": 491,
     "dailyMinutesDown": {
@@ -892,7 +892,7 @@
       "2026-11-29": 680,
       "2026-12-01": 443,
       "2026-11-30": 459,
-      "2026-12-02": 5
+      "2026-12-02": 586
     }
   },
   {
@@ -908,9 +908,9 @@
     "uptimeYear": "100.00%",
     "time": 412,
     "timeDay": 611,
-    "timeWeek": 747,
-    "timeMonth": 731,
-    "timeYear": 417,
+    "timeWeek": 757,
+    "timeMonth": 732,
+    "timeYear": 418,
     "dailyMinutesDown": {}
   },
   {
@@ -926,8 +926,8 @@
     "uptimeYear": "95.32%",
     "time": 126,
     "timeDay": 186,
-    "timeWeek": 348,
-    "timeMonth": 336,
+    "timeWeek": 357,
+    "timeMonth": 337,
     "timeYear": 126,
     "dailyMinutesDown": {
       "2026-04-20": 122,
@@ -1018,8 +1018,8 @@
     "uptimeYear": "100.00%",
     "time": 119,
     "timeDay": 175,
-    "timeWeek": 346,
-    "timeMonth": 338,
+    "timeWeek": 354,
+    "timeMonth": 339,
     "timeYear": 123,
     "dailyMinutesDown": {}
   }
