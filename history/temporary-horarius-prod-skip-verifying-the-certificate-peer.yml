@@ -1,7 +1,7 @@
 url: https://www.gegi.usherbrooke.ca/horarius/
-status: degraded
+status: up
 code: 400
-responseTime: 916
-lastUpdated: 2026-12-05T04:41:55.031Z
+responseTime: 264
+lastUpdated: 2026-12-05T08:35:26.528Z
 startTime: 2024-03-24T10:14:02.888Z
 generator: Upptime <https://github.com/upptime/upptime>
