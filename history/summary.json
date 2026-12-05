@@ -14,7 +14,7 @@
     "timeDay": 704,
     "timeWeek": 641,
     "timeMonth": 614,
-    "timeYear": 601,
+    "timeYear": 602,
     "dailyMinutesDown": {
       "2026-07-31": 468,
       "2026-08-01": 243,
@@ -340,7 +340,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-05": 284,
+      "2026-12-05": 315,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -828,11 +828,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.gegi.usherbrooke.ca.ico",
     "slug": "horarius-prod",
     "status": "degraded",
-    "uptime": "98.71%",
+    "uptime": "98.70%",
     "uptimeDay": "82.98%",
     "uptimeWeek": "47.54%",
-    "uptimeMonth": "54.09%",
-    "uptimeYear": "93.61%",
+    "uptimeMonth": "54.02%",
+    "uptimeYear": "93.60%",
     "time": 492,
     "timeDay": 870,
     "timeWeek": 770,
@@ -894,7 +894,7 @@
       "2026-12-04": 527,
       "2026-12-03": 1440,
       "2026-12-02": 871,
-      "2026-12-05": 3
+      "2026-12-05": 34
     }
   },
   {
@@ -908,7 +908,7 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 413,
+    "time": 416,
     "timeDay": 778,
     "timeWeek": 725,
     "timeMonth": 731,
