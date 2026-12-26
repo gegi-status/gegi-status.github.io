@@ -1,7 +1,7 @@
 url: https://www.usherbrooke.ca/genie-electrique-informatique/
-status: up
+status: degraded
 code: 200
-responseTime: 376
-lastUpdated: 2026-12-26T16:41:33.145Z
+responseTime: 1713
+lastUpdated: 2026-12-26T18:29:42.466Z
 startTime: 2021-12-27T03:06:59.000Z
 generator: Upptime <https://github.com/upptime/upptime>
