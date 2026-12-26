@@ -1,7 +1,7 @@
 url: https://www.usherbrooke.ca/genie/
-status: up
+status: degraded
 code: 200
-responseTime: 545
-lastUpdated: 2026-12-26T16:41:32.510Z
+responseTime: 1491
+lastUpdated: 2026-12-26T18:29:23.204Z
 startTime: 2021-12-27T03:06:56.000Z
 generator: Upptime <https://github.com/upptime/upptime>
